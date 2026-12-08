@@ -2,7 +2,7 @@
 
 # Hi, I'm Gabriel
 
-**PPE @ Durham.** I build research software for markets, physics and space data, mostly in Python and Rust.
+**PPE @ Durham.** I build research software for markets, physics, energy and space data, and robot control in simulation, mostly in Python and Rust.
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-gabrielezerzer-0A66C2?style=flat&logo=linkedin)](https://www.linkedin.com/in/gabrielezerzer/)
 
@@ -13,11 +13,17 @@
 | Project | |
 |---|---|
 | **[tipping-point](https://github.com/GabrielEzerzer/tipping-point)** | JEPA world models trained on physics and markets to learn early warnings of critical transitions. *Preprint soon.* |
-| **[orbit-watch](https://github.com/GabrielEzerzer/orbit-watch)** | Detects unannounced satellite manoeuvres from public orbit data. |
-| **[matching-engine](https://github.com/GabrielEzerzer/matching-engine)** | An order book doing 1.78M messages a second on a cheap cloud CPU. |
+| **[iberian-battery-15min](https://github.com/GabrielEzerzer/iberian-battery-15min)** | What Spain's 15-minute power prices did to battery profits. *Paper soon.* |
+
+## Finished
+
+| Project | |
+|---|---|
+| **[heavy-machinery-autonomy](https://github.com/GabrielEzerzer/heavy-machinery-autonomy)** | A simulated excavator that calibrates itself to each randomised machine: on held-out machines 96-97% of tasks pass, against 3-6% for the baseline. |
+| **[orbit-watch](https://github.com/GabrielEzerzer/orbit-watch)** | Every station-keeping change in the geostationary belt, 2021-2025, dated from public orbit data. |
+| **[matching-engine](https://github.com/GabrielEzerzer/matching-engine)** | An order book in Rust doing 2.38M messages a second on one shared cloud vCPU. |
 | **[hush](https://github.com/GabrielEzerzer/hush)** | Lets AI agents run your apps without ever seeing your secrets. |
 | **[trading-desk](https://github.com/GabrielEzerzer/trading-desk)** | Backtest a strategy, then paper-trade the same code live. |
-| **[iberian-battery-15min](https://github.com/GabrielEzerzer/iberian-battery-15min)** | What Spain's 15-minute power prices did to battery profits. *Paper soon.* |
 
 ## Tech stack
 
